@@ -1,5 +1,8 @@
 {
   "build": {
+    "production": {
+      "distribution": "store"
+    },
     "local-apk": {
       "android": {
         "buildType": "apk"
