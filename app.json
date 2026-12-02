@@ -4,11 +4,11 @@
     "slug": "progres",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/expo.icon/Assets/Logo.png",
     "scheme": "progres",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon",
+      "icon": "./assets/expo.icon/Assets/Logo.png",
       "bundleIdentifier": "com.jonas.progres",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
@@ -16,10 +16,8 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "backgroundColor": "#DCDAD7",
+        "foregroundImage": "./assets/expo.icon/Assets/Logo.png"
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.jonas.progres"
@@ -27,7 +25,7 @@
     "web": {
       "output": "static",
       "bundler": "metro",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/expo.icon/Assets/Logo.png"
     },
     "plugins": [
       "expo-router",
